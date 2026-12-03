@@ -1,3 +1,9 @@
+
+// MAJORITY ELEMENT : Printing the no that is occurs greater than n/2 in which n is no of element in array 
+
+
+// 1. Brute Force apporach 
+
 #include<iostream>
 using namespace std;
 
@@ -39,3 +45,5 @@ cout << "element was " << arr[i] << " occurs " << arr2[i] << " times" << endl;
 
 return 0;
 }
+
+
